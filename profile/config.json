@@ -1,0 +1,117 @@
+{
+  "username": "Duyanhzz",
+  "name": "Ngdyah",
+  "role": "Full stack developer who builds cinematic portfolio sites.",
+  "location": "Hưng Yên, Việt Nam",
+  "avatar": {
+    "path": "profile/assets/avatar.jpg",
+    "crop": {
+      "left": 0,
+      "top": 150,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "about": [
+    {
+      "message": "I am a fourth-year student at Hung Yen University of Technology",
+      "date": "2026"
+    },
+    {
+      "message": "I am studying electrical engineering",
+      "date": "2025"
+    },
+    {
+      "message": "I am releasing an independent STM32 ESP32 code version",
+      "date": "2024"
+    },
+    {
+      "message": "At the beginning of 2023, I first stepped into school",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    { "name": "Facebook", "icon": "facebook" },
+    { "name": "TikTok", "icon": "tiktok" },
+    { "name": "ChatGPT", "icon": "chatgpt" },
+    { "name": "Gemini", "icon": "gemini" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "Antigravity", "icon": "antigravity" }
+  ],
+  "projects": [
+    {
+      "name": "RobotLidar",
+      "url": "https://github.com/Duyanhzz/RobotLidar",
+      "description": "Autonomous LiDAR scanning and obstacle avoidance firmware for robotics builds.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "tags": ["STM32", "LiDAR", "Robotics"]
+    },
+    {
+      "name": "STM32-ESP32-Core",
+      "url": "https://github.com/Duyanhzz",
+      "description": "Independent firmware libraries and drivers for STM32 and ESP32 boards.",
+      "language": "C",
+      "languageColor": "#555555",
+      "tags": ["STM32", "ESP32", "Embedded"]
+    },
+    {
+      "name": "Cinematic-Portfolio",
+      "url": "https://github.com/Duyanhzz",
+      "description": "Motion-driven full stack portfolio websites and interactive web experiences.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["Full-Stack", "Motion", "Web"]
+    },
+    {
+      "name": "profile",
+      "url": "https://github.com/Duyanhzz/profile",
+      "description": "Animated square-grid SVG GitHub profile cards generated with Node.js.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["SVG", "Node.js", "Actions"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@Duyanhzz",
+      "url": "https://github.com/Duyanhzz",
+      "icon": "github"
+    },
+    {
+      "label": "Facebook",
+      "handle": "Ngdyah.1911",
+      "url": "https://www.facebook.com/Ngdyah.1911/",
+      "icon": "facebook"
+    },
+    {
+      "label": "TikTok",
+      "handle": "@ngdyah.1911",
+      "url": "https://www.tiktok.com/@ngdyah.1911",
+      "icon": "tiktok"
+    },
+    {
+      "label": "Repositories",
+      "handle": "Duyanhzz/repos",
+      "url": "https://github.com/Duyanhzz?tab=repositories",
+      "icon": "repos"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

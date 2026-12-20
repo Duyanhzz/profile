@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Activity &amp; Streak — 2 contributions, longest streak 1 day">
+  <title>Activity &amp; Streak — 2 contributions, longest streak 1 day</title>
+  <style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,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') format('woff2');}
+.card-text { font-family: 'JetBrains Mono', monospace; }
+.card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
+.sq { transform-box: fill-box; transform-origin: center; }
+.sk-w0 { animation-delay: 0.00s; }
+.sk-w1 { animation-delay: 0.08s; }
+.sk-w2 { animation-delay: 0.16s; }
+.sk-w3 { animation-delay: 0.24s; }
+.sk-w4 { animation-delay: 0.32s; }
+.sk-w5 { animation-delay: 0.40s; }
+.sk-w6 { animation-delay: 0.48s; }
+.sk-w7 { animation-delay: 0.56s; }
+.sk-w8 { animation-delay: 0.64s; }
+.sk-w9 { animation-delay: 0.72s; }
+.sk-w10 { animation-delay: 0.80s; }
+.sk-w11 { animation-delay: 0.88s; }
+.sk-w12 { animation-delay: 0.96s; }
+.sk-day {
+  animation: dayIn 13s ease-in-out infinite;
+}
+@keyframes dayIn {
+  0%, 2% { opacity: 0.1; transform: scale(0.45); }
+  10%, 87% { opacity: 1; transform: scale(1); }
+  94%, 100% { opacity: 0.1; transform: scale(0.5); }
+}
+.sk-ls {
+  animation: streakPulse 13s ease-in-out infinite;
+}
+@keyframes streakPulse {
+  0%, 10% { fill: var(--base-fill); stroke-opacity: 0; transform: scale(0.9); }
+  18% { fill: #9A0B10; stroke-opacity: 1; transform: scale(1.22); }
+  23%, 87% { fill: #9A0B10; stroke-opacity: 1; transform: scale(1); }
+  94%, 100% { fill: var(--base-fill); stroke-opacity: 0; transform: scale(0.85); }
+}
+.sk-stat {
+  animation: statIn 13s ease-in-out infinite;
+}
+@keyframes statIn {
+  0%, 5% { opacity: 0; transform: translateX(10px); }
+  14%, 87% { opacity: 1; transform: translateX(0px); }
+  94%, 100% { opacity: 0; transform: translateX(8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+  </style>
+  <rect class="card-bg" x="0.75" y="0.75" width="1278.5" height="298.5" rx="16" />
+
+  <rect x="40" y="29" width="12" height="12" rx="3" fill="#E1141A" />
+  <text class="card-text" x="62" y="40" font-size="18" font-weight="700" fill="#1E0B0C">Activity &amp; Streak</text>
+  
+  <line x1="936" y1="68" x2="936" y2="272" stroke="#EAD3CC" stroke-width="1" stroke-dasharray="4 5" />
+  <g><text class="card-text" x="40.0" y="88" font-size="11" fill="#7A5E5A">Dec</text><text class="card-text" x="73.4" y="88" font-size="11" fill="#7A5E5A">Jan</text><text class="card-text" x="140.2" y="88" font-size="11" fill="#7A5E5A">Feb</text><text class="card-text" x="207.0" y="88" font-size="11" fill="#7A5E5A">Mar</text><text class="card-text" x="290.5" y="88" font-size="11" fill="#7A5E5A">Apr</text><text class="card-text" x="357.3" y="88" font-size="11" fill="#7A5E5A">May</text><text class="card-text" x="440.8" y="88" font-size="11" fill="#7A5E5A">Jun</text><text class="card-text" x="507.6" y="88" font-size="11" fill="#7A5E5A">Jul</text><text class="card-text" x="574.4" y="88" font-size="11" fill="#7A5E5A">Aug</text><text class="card-text" x="657.9" y="88" font-size="11" fill="#7A5E5A">Sep</text><text class="card-text" x="724.7" y="88" font-size="11" fill="#7A5E5A">Oct</text><text class="card-text" x="791.5" y="88" font-size="11" fill="#7A5E5A">Nov</text><text class="card-text" x="875.0" y="88" font-size="11" fill="#7A5E5A">Dec</text></g>
+  <g>
+    <rect class="sq sk-day sk-w0" x="40.0" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="40.0" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="40.0" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="40.0" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="40.0" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="40.0" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="40.0" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="56.7" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="56.7" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="56.7" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="56.7" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="56.7" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="56.7" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="56.7" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="73.4" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="73.4" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="73.4" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="73.4" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="73.4" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="73.4" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="73.4" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="90.1" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="90.1" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="90.1" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="90.1" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="90.1" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="90.1" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="90.1" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="106.8" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="106.8" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="106.8" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="106.8" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="106.8" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="106.8" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w0" x="106.8" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="123.5" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="123.5" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="123.5" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="123.5" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="123.5" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="123.5" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="123.5" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="140.2" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="140.2" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="140.2" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="140.2" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="140.2" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="140.2" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="140.2" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="156.9" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="156.9" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="156.9" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="156.9" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="156.9" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="156.9" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="156.9" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="173.6" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="173.6" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="173.6" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="173.6" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="173.6" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="173.6" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w1" x="173.6" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="190.3" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="190.3" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="190.3" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="190.3" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="190.3" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="190.3" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="190.3" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="207.0" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="207.0" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="207.0" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="207.0" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="207.0" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="207.0" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="207.0" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="223.7" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="223.7" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="223.7" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="223.7" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="223.7" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="223.7" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="223.7" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="240.4" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="240.4" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="240.4" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="240.4" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="240.4" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="240.4" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w2" x="240.4" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="257.1" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="257.1" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="257.1" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="257.1" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="257.1" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="257.1" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="257.1" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="273.8" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="273.8" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="273.8" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="273.8" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="273.8" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="273.8" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="273.8" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="290.5" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="290.5" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="290.5" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="290.5" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="290.5" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="290.5" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="290.5" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="307.2" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="307.2" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="307.2" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="307.2" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="307.2" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="307.2" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w3" x="307.2" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="323.9" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="323.9" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="323.9" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="323.9" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="323.9" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="323.9" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="323.9" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="340.6" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="340.6" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="340.6" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="340.6" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="340.6" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="340.6" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="340.6" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="357.3" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="357.3" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="357.3" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="357.3" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="357.3" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="357.3" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="357.3" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="374.0" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="374.0" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="374.0" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="374.0" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="374.0" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="374.0" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w4" x="374.0" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="390.7" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="390.7" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="390.7" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="390.7" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="390.7" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="390.7" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="390.7" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="407.4" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="407.4" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="407.4" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="407.4" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="407.4" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="407.4" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="407.4" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="424.1" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="424.1" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="424.1" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="424.1" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="424.1" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="424.1" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="424.1" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="440.8" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="440.8" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="440.8" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="440.8" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="440.8" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="440.8" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w5" x="440.8" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="457.5" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="457.5" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="457.5" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="457.5" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="457.5" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="457.5" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="457.5" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="474.2" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="474.2" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="474.2" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="474.2" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="474.2" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="474.2" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="474.2" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="490.9" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="490.9" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="490.9" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="490.9" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="490.9" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="490.9" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="490.9" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="507.6" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="507.6" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="507.6" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="507.6" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="507.6" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="507.6" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w6" x="507.6" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="524.3" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="524.3" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="524.3" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="524.3" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="524.3" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="524.3" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="524.3" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="541.0" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="541.0" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="541.0" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="541.0" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="541.0" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="541.0" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="541.0" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="557.7" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="557.7" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="557.7" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="557.7" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="557.7" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="557.7" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="557.7" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="574.4" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="574.4" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="574.4" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="574.4" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="574.4" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="574.4" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w7" x="574.4" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="591.1" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="591.1" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="591.1" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="591.1" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="591.1" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="591.1" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="591.1" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="607.8" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="607.8" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="607.8" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="607.8" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="607.8" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="607.8" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="607.8" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="624.5" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="624.5" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="624.5" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="624.5" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="624.5" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="624.5" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="624.5" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="641.2" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="641.2" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="641.2" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="641.2" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="641.2" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="641.2" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w8" x="641.2" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="657.9" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="657.9" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="657.9" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="657.9" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="657.9" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="657.9" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="657.9" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="674.6" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="674.6" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="674.6" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="674.6" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="674.6" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="674.6" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="674.6" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="691.3" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="691.3" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="691.3" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="691.3" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="691.3" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="691.3" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="691.3" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="708.0" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="708.0" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="708.0" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="708.0" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="708.0" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="708.0" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w9" x="708.0" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="724.7" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="724.7" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="724.7" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="724.7" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="724.7" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="724.7" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="724.7" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="741.4" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="741.4" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="741.4" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="741.4" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="741.4" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="741.4" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="741.4" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="758.1" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="758.1" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="758.1" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="758.1" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="758.1" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="758.1" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="758.1" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="774.8" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="774.8" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="774.8" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="774.8" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="774.8" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="774.8" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w10" x="774.8" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="791.5" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="791.5" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="791.5" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="791.5" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="791.5" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="791.5" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="791.5" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="808.2" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="808.2" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="808.2" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="808.2" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="808.2" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="808.2" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="808.2" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="824.9" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="824.9" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="824.9" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="824.9" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="824.9" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="824.9" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="824.9" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="841.6" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="841.6" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="841.6" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="841.6" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="841.6" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="841.6" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w11" x="841.6" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="858.3" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="858.3" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="858.3" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="858.3" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="858.3" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="858.3" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="858.3" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="875.0" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="875.0" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="875.0" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="875.0" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="875.0" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="875.0" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="875.0" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="891.7" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="891.7" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="891.7" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="891.7" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="891.7" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="891.7" y="181.5" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="891.7" y="198.2" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-ls" x="908.4" y="98.0" width="13.5" height="13.5" rx="2.8" fill="#9A0B10" stroke="#700509" stroke-width="1.35" style="animation-delay:2.10s;--base-fill:#9A0B10" />
+  </g>
+  <text class="card-text" x="40" y="242.89999999999998" font-size="11" fill="#7A5E5A">Less</text>
+    <rect x="74" y="232.89999999999998" width="11.5" height="11.5" rx="2.5" fill="#F1E2DD" />
+    <rect x="90" y="232.89999999999998" width="11.5" height="11.5" rx="2.5" fill="#F7C6BF" />
+    <rect x="106" y="232.89999999999998" width="11.5" height="11.5" rx="2.5" fill="#F08A80" />
+    <rect x="122" y="232.89999999999998" width="11.5" height="11.5" rx="2.5" fill="#E1141A" />
+    <rect x="138" y="232.89999999999998" width="11.5" height="11.5" rx="2.5" fill="#9A0B10" />
+    <text class="card-text" x="158" y="242.89999999999998" font-size="11" fill="#7A5E5A">More</text>
+    <rect x="240" y="232.89999999999998" width="11.5" height="11.5" rx="2.5" fill="#9A0B10" stroke="#700509" stroke-width="1.2" />
+    <text class="card-text" x="258" y="242.89999999999998" font-size="11" fill="#7A5E5A">Longest streak</text>
+
+  <g class="sk-stat" style="animation-delay:0.60s">
+    <rect x="958" y="72" width="286" height="58" rx="10" fill="#FFFFFF" stroke="#EAD3CC" stroke-width="1.2" />
+    <rect x="958" y="82" width="4.5" height="38" rx="2.2" fill="#F08A80" />
+    <text class="card-text" x="976" y="94" font-size="11.5" fill="#7A5E5A">Total contributions</text>
+    <text class="card-text" x="976" y="116" font-size="19" font-weight="700" fill="#1E0B0C">2</text>
+    <text class="card-text" x="1230" y="115" text-anchor="end" font-size="10.5" fill="#7A5E5A">past 12 months</text>
+  </g>
+
+  <g class="sk-stat" style="animation-delay:0.88s">
+    <rect x="958" y="140" width="286" height="58" rx="10" fill="#FFFFFF" stroke="#EAD3CC" stroke-width="1.2" />
+    <rect x="958" y="150" width="4.5" height="38" rx="2.2" fill="#E1141A" />
+    <text class="card-text" x="976" y="162" font-size="11.5" fill="#7A5E5A">Current streak</text>
+    <text class="card-text" x="976" y="184" font-size="19" font-weight="700" fill="#1E0B0C">1 day</text>
+    <text class="card-text" x="1230" y="183" text-anchor="end" font-size="10.5" fill="#7A5E5A">Dec 20 – Dec 20</text>
+  </g>
+
+  <g class="sk-stat" style="animation-delay:1.16s">
+    <rect x="958" y="208" width="286" height="58" rx="10" fill="#FFFFFF" stroke="#EAD3CC" stroke-width="1.2" />
+    <rect x="958" y="218" width="4.5" height="38" rx="2.2" fill="#9A0B10" />
+    <text class="card-text" x="976" y="230" font-size="11.5" fill="#7A5E5A">Longest streak</text>
+    <text class="card-text" x="976" y="252" font-size="19" font-weight="700" fill="#1E0B0C">1 day</text>
+    <text class="card-text" x="1230" y="251" text-anchor="end" font-size="10.5" fill="#7A5E5A">Dec 20 – Dec 20, 2026</text>
+  </g>
+</svg>
