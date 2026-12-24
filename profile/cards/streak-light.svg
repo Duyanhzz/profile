@@ -428,6 +428,7 @@
     <rect class="sq sk-ls" x="908.4" y="114.7" width="13.5" height="13.5" rx="2.8" fill="#9A0B10" stroke="#700509" stroke-width="1.35" style="animation-delay:2.22s;--base-fill:#E1141A" />
     <rect class="sq sk-day sk-w12" x="908.4" y="131.4" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
     <rect class="sq sk-day sk-w12" x="908.4" y="148.1" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
+    <rect class="sq sk-day sk-w12" x="908.4" y="164.8" width="13.5" height="13.5" rx="2.8" fill="#F1E2DD" />
   </g>
   <text class="card-text" x="40" y="242.89999999999998" font-size="11" fill="#7A5E5A">Less</text>
     <rect x="74" y="232.89999999999998" width="11.5" height="11.5" rx="2.5" fill="#F1E2DD" />
